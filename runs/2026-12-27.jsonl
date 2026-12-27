@@ -1,3 +1,4 @@
 {"run_id":1,"started_at":"2026-12-27T02:18:52.472582+00:00","finished_at":"2026-12-27T02:21:40.274377+00:00","markets_seen":234,"markets_enriched":21,"api_calls":260,"errors":null}
 {"run_id":1,"started_at":"2026-12-27T09:15:31.061958+00:00","finished_at":"2026-12-27T09:18:10.393707+00:00","markets_seen":234,"markets_enriched":21,"api_calls":260,"errors":null}
 {"run_id":1,"started_at":"2026-12-27T16:29:08.871965+00:00","finished_at":"2026-12-27T16:31:51.587814+00:00","markets_seen":234,"markets_enriched":21,"api_calls":260,"errors":null}
+{"run_id":1,"started_at":"2026-12-27T20:56:30.035144+00:00","finished_at":"2026-12-27T20:59:00.425092+00:00","markets_seen":234,"markets_enriched":13,"api_calls":252,"errors":null}
